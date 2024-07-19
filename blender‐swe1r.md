@@ -1,0 +1,1 @@
+Welcome to the blender-swe1r wiki! This wiki contains documentation for the SWE1R Import/Export add-on for Blender. Here you'll find everything you need to start creating custom assets for Star Wars Episode I: Racer in Blender.  
